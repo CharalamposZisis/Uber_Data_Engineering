@@ -8,4 +8,3 @@ The connection.py module is responsible to send events to event hub.
 The api.pi module contain a FastApi app and creates a UI where I can book a a ride.
 
 The Data (samples data) i took it from anshlambagit repo.
-
